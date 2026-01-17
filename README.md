@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Alex 👋🏼
 
-<!--
-**SofTonys/SofTonys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Backend Developer designing application architectures and building products for business, including SaaS and CRM systems.  
+I also create automation tools to simplify workflows and improve efficiency.  
+I focus on clean, maintainable code and practical solutions that deliver real value.
 
-Here are some ideas to get you started:
+## 🧠 Languages
+- Python (primary)
+- C++ (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech stack
+- REST APIs
+- Telegram Bots
+- Automation (Selenium, requests)
+- Redis (caching)
+- JSON / simple storage
+- Git, GitHub
+
+## 📌 What you can find here
+- Backend projects and experiments
+- Automation scripts
+- Telegram bots (architecture & logic demos)
+- Clean and readable code examples
+
+## 📫 Contact
+- Email: alexynderisepic@gmail.com
+- Telegram: [@alexyndier](https://t.me/alexyndier)
